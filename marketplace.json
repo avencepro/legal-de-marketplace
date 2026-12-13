@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "legal-de-marketplace",
+  "description": "Kleiner Einzel-Marketplace: Legal DE",
+  "owner": {
+    "name": "Your Organization"
+  },
+  "plugins": [
+    {
+      "name": "legal-de",
+      "description": "Prüft und strukturiert rechtliche Fragen für deutsche Webdesign- und Digitalagenturen; markiert Risiken und offene Punkte.",
+      "source": "./plugins/legal-de"
+    }
+  ]
+}
